@@ -1,0 +1,477 @@
+<!DOCTYPE html>
+<html lang="pt-BR" class="scroll-smooth">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Clínica de Fonoaudiologia especializada em linguagem infantil, voz profissional e reabilitação auditiva. Promovendo bem-estar e comunicação clara.">
+    <title>Clínica Bem Falar | Fonoaudiologia Especializada</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- Phosphor Icons -->
+    <script src="https://unpkg.com/@phosphor-icons/web"></script>
+
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Outfit', 'sans-serif'],
+                    },
+                    colors: {
+                        primary: {
+                            50: '#f0f9ff',
+                            100: '#e0f2fe',
+                            200: '#bae6fd',
+                            300: '#7dd3fc',
+                            400: '#38bdf8', /* Azul claro vibrante */
+                            500: '#0ea5e9',
+                            600: '#0284c7',
+                            700: '#0369a1',
+                            800: '#075985',
+                            900: '#0c4a6e',
+                        },
+                        base: '#f8fafc',
+                    },
+                    animation: {
+                        'float': 'float 6s ease-in-out infinite',
+                    },
+                    keyframes: {
+                        float: {
+                            '0%, 100%': { transform: 'translateY(0)' },
+                            '50%': { transform: 'translateY(-10px)' },
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        .glass-nav {
+            background: rgba(255, 255, 255, 0.85);
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+            border-bottom: 1px solid rgba(226, 232, 240, 0.8);
+        }
+
+        .card-hover {
+            transition: all 0.3s ease;
+        }
+
+        .card-hover:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 20px 25px -5px rgba(14, 165, 233, 0.1), 0 10px 10px -5px rgba(14, 165, 233, 0.04);
+        }
+    </style>
+</head>
+
+<body class="font-sans text-slate-800 bg-base antialiased">
+
+    <!-- Navegação / Header -->
+    <header class="fixed w-full top-0 z-50 glass-nav transition-all duration-300">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-20">
+                <div class="flex items-center gap-2">
+                    <i class="ph ph-waves text-primary-500 text-3xl"></i>
+                    <span class="font-bold text-xl tracking-tight text-slate-800">Bem<span
+                            class="text-primary-500">Falar</span></span>
+                </div>
+                <nav class="hidden md:flex space-x-8">
+                    <a href="#hero"
+                        class="text-slate-600 hover:text-primary-500 font-medium transition-colors">Início</a>
+                    <a href="#servicos"
+                        class="text-slate-600 hover:text-primary-500 font-medium transition-colors">Serviços</a>
+                    <a href="#sobre" class="text-slate-600 hover:text-primary-500 font-medium transition-colors">Sobre
+                        Mim</a>
+                    <a href="#depoimentos"
+                        class="text-slate-600 hover:text-primary-500 font-medium transition-colors">Depoimentos</a>
+                </nav>
+                <div class="hidden md:flex">
+                    <a href="#contato"
+                        class="bg-primary-500 hover:bg-primary-600 text-white px-6 py-2.5 rounded-full font-medium transition-all shadow-md hover:shadow-lg transform hover:-translate-y-0.5">
+                        Fale Conosco
+                    </a>
+                </div>
+                <!-- Menu Mobile (simplificado para demonstração) -->
+                <button class="md:hidden text-slate-600">
+                    <i class="ph ph-list text-3xl"></i>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Seção Hero -->
+    <section id="hero" class="relative pt-32 pb-20 lg:pt-48 lg:pb-32 overflow-hidden">
+        <!-- Elementos decorativos de fundo -->
+        <div
+            class="absolute top-0 right-0 -mr-20 -mt-20 w-96 h-96 rounded-full bg-primary-100 opacity-50 blur-3xl mix-blend-multiply">
+        </div>
+        <div
+            class="absolute bottom-0 left-0 -ml-20 -mb-20 w-80 h-80 rounded-full bg-blue-100 opacity-50 blur-3xl mix-blend-multiply">
+        </div>
+
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative">
+            <div class="grid lg:grid-cols-2 gap-12 items-center">
+                <div class="text-center lg:text-left z-10">
+                    <span
+                        class="inline-block py-1 px-3 rounded-full bg-primary-50 text-primary-600 text-sm font-semibold tracking-wide mb-6">
+                        Comunicação e Bem-estar
+                    </span>
+                    <h1 class="text-4xl md:text-5xl lg:text-6xl font-bold text-slate-900 leading-tight mb-6">
+                        Dê voz ao que <span
+                            class="text-transparent bg-clip-text bg-gradient-to-r from-primary-500 to-blue-600">realmente
+                            importa</span>.
+                    </h1>
+                    <p class="text-lg md:text-xl text-slate-600 mb-8 max-w-2xl mx-auto lg:mx-0">
+                        Ajudamos você e sua família a superar barreiras e se conectar com o mundo através de um cuidado
+                        fonoaudiológico acolhedor, moderno e especializado.
+                    </p>
+                    <div class="flex flex-col sm:flex-row gap-4 justify-center lg:justify-start">
+                        <a href="#contato"
+                            class="bg-primary-500 hover:bg-primary-600 text-white px-8 py-4 rounded-full font-semibold text-lg transition-all shadow-lg shadow-primary-500/30 hover:shadow-primary-500/50 transform hover:-translate-y-1 flex justify-center items-center gap-2">
+                            Agendar Consulta
+                            <i class="ph ph-calendar-plus text-xl"></i>
+                        </a>
+                        <a href="#servicos"
+                            class="bg-white hover:bg-slate-50 text-slate-700 border border-slate-200 px-8 py-4 rounded-full font-semibold text-lg transition-all shadow-sm flex justify-center items-center gap-2">
+                            Conhecer Serviços
+                        </a>
+                    </div>
+                </div>
+
+                <div class="relative hidden sm:block lg:ml-auto z-10 animate-float">
+                    <div class="relative w-full max-w-md mx-auto aspect-square">
+                        <!-- Imagem gerada no mockup, idealmente uma foto suave da profissional em atendimento ou retrato amigável -->
+                        <div
+                            class="w-full h-full rounded-[2rem] bg-gradient-to-tr from-primary-100 to-white p-2 shadow-2xl rotate-3 transition-transform hover:rotate-0 duration-500">
+                            <img src="https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80"
+                                alt="Fonoaudióloga sorrindo em atendimento"
+                                class="w-full h-full object-cover rounded-[1.5rem]" />
+                        </div>
+
+                        <!-- Badge flutuante -->
+                        <div
+                            class="absolute -bottom-6 -left-6 bg-white p-4 rounded-2xl shadow-xl flex items-center gap-4">
+                            <div class="bg-green-100 text-green-600 p-3 rounded-full">
+                                <i class="ph-fill ph-star text-2xl"></i>
+                            </div>
+                            <div>
+                                <p class="text-xs text-slate-500 font-medium">Pacientes Felizes</p>
+                                <p class="font-bold text-slate-800 text-xl">+500</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Seção Serviços -->
+    <section id="servicos" class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-16">
+                <h2 class="text-3xl md:text-4xl font-bold text-slate-900 mb-4">Nossas Especialidades</h2>
+                <p class="text-slate-600 text-lg">Oferecemos tratamentos baseados em evidências, com uma abordagem
+                    humanizada para cada fase da vida.</p>
+            </div>
+
+            <div class="grid md:grid-cols-3 gap-8">
+                <!-- Card 1 -->
+                <div class="bg-slate-50 rounded-3xl p-8 border border-slate-100 card-hover">
+                    <div
+                        class="w-16 h-16 rounded-2xl bg-primary-100 text-primary-600 flex items-center justify-center mb-6">
+                        <i class="ph ph-baby text-3xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-slate-800 mb-3">Linguagem Infantil</h3>
+                    <p class="text-slate-600 mb-6 leading-relaxed">
+                        Acompanhamento e intervenção precoce em atrasos de fala, transtornos de linguagem e dificuldades
+                        na escrita e leitura escolar.
+                    </p>
+                    <a href="#contato"
+                        class="text-primary-600 font-semibold inline-flex items-center gap-2 hover:text-primary-700 transition">
+                        Saber mais <i class="ph ph-arrow-right"></i>
+                    </a>
+                </div>
+
+                <!-- Card 2 -->
+                <div class="bg-slate-50 rounded-3xl p-8 border border-slate-100 card-hover">
+                    <div
+                        class="w-16 h-16 rounded-2xl bg-indigo-100 text-indigo-600 flex items-center justify-center mb-6">
+                        <i class="ph ph-microphone-stage text-3xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-slate-800 mb-3">Voz Profissional</h3>
+                    <p class="text-slate-600 mb-6 leading-relaxed">
+                        Aprimoramento vocal para professores, cantores e executivos. Tratamento de rouquidão, cansaço
+                        vocal e lesões nas cordas vocais.
+                    </p>
+                    <a href="#contato"
+                        class="text-indigo-600 font-semibold inline-flex items-center gap-2 hover:text-indigo-700 transition">
+                        Saber mais <i class="ph ph-arrow-right"></i>
+                    </a>
+                </div>
+
+                <!-- Card 3 -->
+                <div class="bg-slate-50 rounded-3xl p-8 border border-slate-100 card-hover">
+                    <div class="w-16 h-16 rounded-2xl bg-teal-100 text-teal-600 flex items-center justify-center mb-6">
+                        <i class="ph ph-ear text-3xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-slate-800 mb-3">Reabilitação Auditiva</h3>
+                    <p class="text-slate-600 mb-6 leading-relaxed">
+                        Treinamento auditivo, adaptação de aparelhos e terapia para processamento auditivo central,
+                        focando na qualidade de vida.
+                    </p>
+                    <a href="#contato"
+                        class="text-teal-600 font-semibold inline-flex items-center gap-2 hover:text-teal-700 transition">
+                        Saber mais <i class="ph ph-arrow-right"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Seção Sobre a Profissional -->
+    <section id="sobre" class="py-20 bg-primary-50 relative overflow-hidden">
+        <!-- Decorador geométrico -->
+        <div class="absolute top-0 right-0 transform translate-x-1/2 -translate-y-1/2 opacity-10">
+            <svg width="404" height="404" fill="none" viewBox="0 0 404 404">
+                <defs>
+                    <pattern id="85737c0e-0916-41d7-917f-596dc7edfa27" x="0" y="0" width="20" height="20"
+                        patternUnits="userSpaceOnUse">
+                        <rect x="0" y="0" width="4" height="4" class="text-primary-600" fill="currentColor"></rect>
+                    </pattern>
+                </defs>
+                <rect width="404" height="404" fill="url(#85737c0e-0916-41d7-917f-596dc7edfa27)"></rect>
+            </svg>
+        </div>
+
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex flex-col lg:flex-row items-center gap-12 lg:gap-20">
+                <div class="lg:w-1/2 w-full max-w-md">
+                    <div class="aspect-[4/5] rounded-3xl overflow-hidden shadow-xl border-4 border-white relative">
+                        <img src="https://images.unsplash.com/photo-1559839734-2b71ea197ec2?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80"
+                            alt="Dra. [Nome do Profissional]" class="w-full h-full object-cover">
+                        <div
+                            class="absolute bottom-0 inset-x-0 bg-gradient-to-t from-slate-900/80 to-transparent p-6 text-white pt-20">
+                            <p class="font-bold text-xl">Dra. Mariana Costa</p>
+                            <p class="text-slate-200 text-sm">CRFa 12345/SP</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="lg:w-1/2">
+                    <h2 class="text-3xl md:text-4xl font-bold text-slate-900 mb-6">Sobre a Dra. Mariana</h2>
+                    <div class="space-y-4 text-slate-600 text-lg">
+                        <p>
+                            Olá! Sou Mariana Costa, fonoaudióloga apaixonada por transformar vidas através da
+                            comunicação. Com mais de 10 anos de experiência clínica, acredito que uma boa comunicação é
+                            a chave para o desenvolvimento humano e a autoestima.
+                        </p>
+                        <p>
+                            Graduada pela Universidade Federal e com especialização em Audiologia e Linguagem, dedico-me
+                            a oferecer um atendimento empático e lúdico para crianças, além de técnicas avançadas para
+                            adultos e profissionais da voz.
+                        </p>
+                        <p>
+                            Meu objetivo no consultório é criar um ambiente seguro e acolhedor onde cada paciente seja
+                            visto de forma única, respeitando seu tempo e suas singularidades para alcançar os melhores
+                            resultados.
+                        </p>
+                    </div>
+
+                    <div class="mt-8 pt-8 border-t border-slate-200 grid grid-cols-2 gap-4">
+                        <div class="flex items-center gap-3">
+                            <div
+                                class="w-10 h-10 rounded-full bg-primary-100 flex items-center justify-center text-primary-600">
+                                <i class="ph ph-certificate text-xl"></i>
+                            </div>
+                            <span class="font-medium text-slate-800">Especialista</span>
+                        </div>
+                        <div class="flex items-center gap-3">
+                            <div
+                                class="w-10 h-10 rounded-full bg-primary-100 flex items-center justify-center text-primary-600">
+                                <i class="ph ph-heart text-xl"></i>
+                            </div>
+                            <span class="font-medium text-slate-800">Atendimento Humanizado</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Seção de Depoimentos -->
+    <section id="depoimentos" class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl md:text-4xl font-bold text-slate-900 mb-4">O que dizem os pacientes</h2>
+                <div class="w-20 h-1 bg-primary-500 mx-auto rounded-full"></div>
+            </div>
+
+            <div class="grid md:grid-cols-3 gap-8">
+                <!-- Depoimento 1 -->
+                <div class="bg-base p-8 rounded-3xl relative">
+                    <i class="ph-fill ph-quotes text-5xl text-primary-100 absolute top-4 right-6"></i>
+                    <div class="flex gap-1 text-amber-400 mb-4">
+                        <i class="ph-fill ph-star"></i>
+                        <i class="ph-fill ph-star"></i>
+                        <i class="ph-fill ph-star"></i>
+                        <i class="ph-fill ph-star"></i>
+                        <i class="ph-fill ph-star"></i>
+                    </div>
+                    <p class="text-slate-600 italic mb-6 relative z-10">
+                        "O avanço do meu filho na fala foi incrível. A Dra. Mariana tem um dom com crianças, as sessões
+                        são puramente lúdicas, ele nem percebe que está em terapia."
+                    </p>
+                    <div class="flex items-center gap-4">
+                        <div
+                            class="w-12 h-12 bg-slate-200 rounded-full flex items-center justify-center font-bold text-slate-500">
+                            C
+                        </div>
+                        <div>
+                            <p class="font-bold text-slate-800">Camila Silva</p>
+                            <p class="text-sm text-slate-500">Mãe do Lucas, 4 anos</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Depoimento 2 -->
+                <div class="bg-base p-8 rounded-3xl relative">
+                    <i class="ph-fill ph-quotes text-5xl text-primary-100 absolute top-4 right-6"></i>
+                    <div class="flex gap-1 text-amber-400 mb-4">
+                        <i class="ph-fill ph-star"></i>
+                        <i class="ph-fill ph-star"></i>
+                        <i class="ph-fill ph-star"></i>
+                        <i class="ph-fill ph-star"></i>
+                        <i class="ph-fill ph-star"></i>
+                    </div>
+                    <p class="text-slate-600 italic mb-6 relative z-10">
+                        "Como professor, eu sofria de rouquidão constante. Os exercícios e os cuidados vocais que
+                        aprendi mudaram minha rotina e recuperaram minha voz."
+                    </p>
+                    <div class="flex items-center gap-4">
+                        <div
+                            class="w-12 h-12 bg-slate-200 rounded-full flex items-center justify-center font-bold text-slate-500">
+                            R
+                        </div>
+                        <div>
+                            <p class="font-bold text-slate-800">Roberto Mendes</p>
+                            <p class="text-sm text-slate-500">Professor Universitário</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Depoimento 3 -->
+                <div class="bg-base p-8 rounded-3xl relative">
+                    <i class="ph-fill ph-quotes text-5xl text-primary-100 absolute top-4 right-6"></i>
+                    <div class="flex gap-1 text-amber-400 mb-4">
+                        <i class="ph-fill ph-star"></i>
+                        <i class="ph-fill ph-star"></i>
+                        <i class="ph-fill ph-star"></i>
+                        <i class="ph-fill ph-star"></i>
+                        <i class="ph-fill ph-star"></i>
+                    </div>
+                    <p class="text-slate-600 italic mb-6 relative z-10">
+                        "Fazer o teste auditivo e a adaptação do aparelho com tanto carinho me deu mais segurança.
+                        Voltei a ouvir os detalhes do mundo."
+                    </p>
+                    <div class="flex items-center gap-4">
+                        <div
+                            class="w-12 h-12 bg-slate-200 rounded-full flex items-center justify-center font-bold text-slate-500">
+                            D
+                        </div>
+                        <div>
+                            <p class="font-bold text-slate-800">Dona Sônia</p>
+                            <p class="text-sm text-slate-500">Paciente, 68 anos</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Rodapé (Footer) / Contato -->
+    <footer id="contato" class="bg-slate-900 text-white pt-16 pb-8 border-t-[8px] border-primary-500">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid md:grid-cols-3 gap-12 mb-12">
+                <!-- Marca e Intro -->
+                <div>
+                    <div class="flex items-center gap-2 mb-6">
+                        <i class="ph ph-waves text-primary-400 text-3xl"></i>
+                        <span class="font-bold text-2xl tracking-tight">Bem<span
+                                class="text-primary-400">Falar</span></span>
+                    </div>
+                    <p class="text-slate-400 mb-6">
+                        Comunicação e cuidado que transformam. Agende sua avaliação e comece sua jornada para melhorar
+                        sua qualidade de vida.
+                    </p>
+                    <div class="flex space-x-4">
+                        <a href="#"
+                            class="w-10 h-10 rounded-full bg-slate-800 hover:bg-primary-500 flex items-center justify-center transition-colors">
+                            <i class="ph-fill ph-instagram-logo text-xl"></i>
+                        </a>
+                        <a href="#"
+                            class="w-10 h-10 rounded-full bg-slate-800 hover:bg-primary-500 flex items-center justify-center transition-colors">
+                            <i class="ph-fill ph-facebook-logo text-xl"></i>
+                        </a>
+                        <a href="#"
+                            class="w-10 h-10 rounded-full bg-slate-800 hover:bg-primary-500 flex items-center justify-center transition-colors">
+                            <i class="ph-fill ph-whatsapp-logo text-xl"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Links Rápidos -->
+                <div>
+                    <h4 class="text-lg font-bold mb-6 border-b border-slate-800 pb-2 inline-block">Navegação</h4>
+                    <ul class="space-y-3">
+                        <li><a href="#hero" class="text-slate-400 hover:text-white transition">Início</a></li>
+                        <li><a href="#servicos" class="text-slate-400 hover:text-white transition">Serviços</a></li>
+                        <li><a href="#sobre" class="text-slate-400 hover:text-white transition">Sobre a Profissional</a>
+                        </li>
+                        <li><a href="#depoimentos" class="text-slate-400 hover:text-white transition">Depoimentos</a>
+                        </li>
+                    </ul>
+                </div>
+
+                <!-- Contatos -->
+                <div>
+                    <h4 class="text-lg font-bold mb-6 border-b border-slate-800 pb-2 inline-block">Fale Conosco</h4>
+                    <ul class="space-y-4">
+                        <li class="flex items-start gap-4 text-slate-400">
+                            <i class="ph ph-map-pin mt-1 text-primary-400 text-xl"></i>
+                            <span>Av. Paulista, 1000 - Conj. 12<br>Bela Vista, São Paulo - SP</span>
+                        </li>
+                        <li class="flex items-center gap-4 text-slate-400">
+                            <i class="ph ph-phone text-primary-400 text-xl"></i>
+                            <span>(11) 98765-4321</span>
+                        </li>
+                        <li class="flex items-center gap-4 text-slate-400">
+                            <i class="ph ph-envelope-simple text-primary-400 text-xl"></i>
+                            <span>contato@bemfalarclinica.com.br</span>
+                        </li>
+                    </ul>
+
+                    <a href="https://wa.me/5511987654321" target="_blank"
+                        class="mt-8 bg-green-500 hover:bg-green-600 text-white px-6 py-3 rounded-full font-medium transition-all shadow-lg flex items-center justify-center gap-2 w-full sm:w-auto">
+                        <i class="ph-fill ph-whatsapp-logo text-xl"></i>
+                        Agendar no WhatsApp
+                    </a>
+                </div>
+            </div>
+
+            <div class="border-t border-slate-800 pt-8 mt-8 text-center text-slate-500 text-sm">
+                <p>&copy; 2026 Clínica Bem Falar. Todos os direitos reservados. CRT xxxx</p>
+            </div>
+        </div>
+    </footer>
+
+</body>
+
+</html>
